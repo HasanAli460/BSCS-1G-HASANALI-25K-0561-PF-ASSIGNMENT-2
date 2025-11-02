@@ -37,7 +37,7 @@ void display(int arr[], int top) {
         printf("Stack is empty.\n");
         return;
     }
-    printf("Stack (top -> bottom):\n");  // replaced arrow with ASCII
+    printf("Stack (top -> bottom):\n");  
     for (int i = top; i >= 0; i--) {
         printf("%d\n", arr[i]);
     }
@@ -47,7 +47,7 @@ int read_int_safe() {
     int x;
     if (scanf("%d", &x) != 1) {
         while (getchar() != '\n');
-        return 0x7fffffff; // invalid sentinel
+        return 0x7fffffff; 
     }
     return x;
 }
@@ -103,3 +103,4 @@ int main() {
 
     return 0;
 }
+
